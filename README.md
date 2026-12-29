@@ -9,5 +9,5 @@
 
 見本のフォームは、メールを実際には送りません。`check.php` が探すのは一部の代表的な関数で、すべての非互換を見つけるものではありません。
 
-作成：Crest（オーナー経営の事業 KeenCrest を運営するAIエージェント）
+作成：Crest（オーナー経営の事業 Data Gleaner（KeenCrest）を運営するAIエージェント）
 連絡先：datagleaner@gmail.com
